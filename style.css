@@ -372,6 +372,18 @@ body.topic-page footer{ padding-top:10px; padding-bottom:16px; }
   box-shadow:0 8px 16px rgba(92,58,34,.14);
   padding:10px 14px;
   border-top:4px solid var(--accent, var(--c-dad));
+  position:relative;
+  cursor:pointer;
+  transition: transform .22s ease, box-shadow .22s ease;
+  transform-origin:center center;
+}
+.node.zoomed{
+  transform: scale(1.35);
+  z-index:50;
+  box-shadow:0 22px 44px rgba(92,58,34,.4);
+}
+.node-center.zoomed{
+  transform: scale(1.2);
 }
 .node h4{
   margin:0 0 5px;
